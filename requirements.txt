@@ -1,0 +1,6 @@
+streamlit
+pandas
+google-genai
+twilio
+qrcode[pil]
+Pillow
